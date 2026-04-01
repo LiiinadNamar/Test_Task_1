@@ -1,8 +1,8 @@
-# CRM-Filler
+# CRM Intake Automation System
 
 ## Overview
 
-CRM-Filler is a local CRM automation project that extracts structured CRM entities from unstructured input and writes them into JSON-based CRM storage.
+CRM Intake Automation System is a local CRM automation project that extracts structured CRM entities from unstructured input and writes them into JSON-based CRM storage.
 
 The system supports:
 - meeting summary extraction;
@@ -21,7 +21,7 @@ Core stack:
 ## Project Structure
 
 ```text
-CRM-Filler/
+CRM Intake Automation System/
 ├── app.py
 ├── crm.py
 ├── document_processor.py
