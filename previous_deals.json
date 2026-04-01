@@ -1,0 +1,57 @@
+[
+  {
+    "deal_id": "D-3034",
+    "company_name": "Northbridge Retail Solutions Ltd",
+    "deal_name": "Business Loan for Northbridge Retail Solutions Ltd",
+    "value": 185000,
+    "currency": "GBP",
+    "stage": "Application",
+    "timeline": "Within 30 days",
+    "next_steps": "Provide supporting documents (bank statements, management accounts, VAT records, supplier contracts, cash flow projections) and schedule a call.",
+    "competitors": []
+  },
+  {
+    "deal_id": "D-3035",
+    "company_name": "EcoStream Technologies Ltd",
+    "deal_name": "EcoStream Technologies Ltd - Manufacturing Expansion Loan",
+    "value": 250000,
+    "currency": "GBP",
+    "stage": "Application",
+    "timeline": "Within 45 days",
+    "next_steps": "Discuss application in detail",
+    "competitors": []
+  },
+  {
+    "deal_id": "D-3037",
+    "company_name": "AutoTicket LLC",
+    "deal_name": "Auto Deal",
+    "value": 120000,
+    "currency": "GBP",
+    "stage": "Application",
+    "timeline": "2 weeks",
+    "next_steps": "send proposal",
+    "competitors": []
+  },
+  {
+    "deal_id": "D-3038",
+    "company_name": "Heritage Stay Ltd",
+    "deal_name": "Property Expansion Loan",
+    "value": 120000,
+    "currency": "GBP",
+    "stage": "Application",
+    "timeline": "60 Months",
+    "next_steps": "Site visit or call at convenience.",
+    "competitors": []
+  },
+  {
+    "deal_id": "D-3039",
+    "company_name": "Nova Retail Tech Ltd",
+    "deal_name": "Nova Retail Tech - Digital Infrastructure & Market Expansion",
+    "value": 75000,
+    "currency": "GBP",
+    "stage": "Application",
+    "timeline": "18 Months",
+    "next_steps": "Discuss how capital injection will move towards Series A funding.",
+    "competitors": []
+  }
+]

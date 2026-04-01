@@ -1,0 +1,53 @@
+@media (max-width: 992px) {
+    .page-shell {
+        margin: 1.4rem auto;
+    }
+
+    .hero-title {
+        padding: 1.25rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .page-shell {
+        padding: 0 0.8rem;
+    }
+
+    .section-head {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .table-shell {
+        max-height: 360px;
+    }
+
+    .btn,
+    .form-control,
+    .form-select {
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-title h1 {
+        font-size: 1.3rem;
+    }
+
+    .hero-title p {
+        font-size: 0.92rem;
+    }
+
+    .reply-modal {
+        width: 95vw;
+        top: 52%;
+    }
+
+    .meta-actions {
+        justify-content: stretch;
+    }
+
+    .meta-actions .btn {
+        flex: 1 1 auto;
+    }
+}

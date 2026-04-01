@@ -1,0 +1,399 @@
+[
+  {
+    "ticket_id": "T-0003",
+    "created_at": "2026-03-28T12:04:39.191812+00:00",
+    "source": "manual",
+    "source_email": "e.rodriguez@ecostream-tech.co.uk",
+    "idempotency_key": null,
+    "status": "rejected",
+    "summary": "EcoStream Technologies Ltd requested loan. Expected timeline: Within 45 days. Next steps: Discuss application in detail.",
+    "raw_summary": "Dear Team,\n\nI hope this email finds you well. My name is Elena Rodriguez, and I am the CEO of EcoStream Technologies Ltd. I am writing to formally submit a request for a business loan to facilitate the next stage of our manufacturing expansion.\n\nOver the past 24 months, EcoStream has established a strong foothold in the industrial water filtration market. We have successfully completed pilot programs across Northern England and recently secured long-term service contracts with two major manufacturing conglomerates. To meet the resulting surge in order volume, we require additional capital to scale our production capacity and optimize our supply chain.\n\nI would like to request a loan in the amount of GBP 250,000.\n\nThe primary objectives for this funding are:\n\nAutomation: Purchasing specialized machinery to automate our primary assembly line.\n\nInventory Scaling: Bulk procurement of raw materials to reduce unit costs and protect against price volatility.\n\nOperational Growth: Expanding our technical support team to fulfill new long-term contract obligations.\n\nKey Business Information\n\nFeature\tDetails\nAnnual Turnover (Last Year)\tApproximately GBP 2.4M\nCurrent Debt Exposure\tMinimal; no outstanding or overdue obligations\nRequested Loan Amount\tGBP 250,000\nPreferred Loan Tenor\t36 months\nRepayment Preference\tMonthly installments\nTarget Disbursement\tWithin 45 days\nContact Details:\n\nFull Name: Elena Rodriguez\n\nPhone: +44 7700 900555\n\nEmail: e.rodriguez@ecostream-tech.co.uk\n\nI have all supporting documentation ready for your review, including our last two years of audited accounts, current management accounts, and a detailed 12-month cash flow projection. I am available for a call at your earliest convenience this week to discuss our application in more detail.\n\nThank you for your time and for considering EcoStream Technologies as a partner for growth.\n\nKind regards,\n\nElena Rodriguez\nCEO, EcoStream Technologies Ltd\nPhone: +44 7700 900555\nEmail: e.rodriguez@ecostream-tech.co.uk",
+    "company_name": "EcoStream Technologies Ltd",
+    "timeline": "Within 45 days",
+    "next_steps": "Discuss application in detail",
+    "deal_type": "loan",
+    "confidence": {
+      "overall": 0.0,
+      "contacts": 0.0,
+      "companies": 0.0,
+      "deals": 0.0
+    },
+    "duplicates": {
+      "companies": [],
+      "contacts": []
+    },
+    "review_notes": "I dont like it",
+    "reply_draft": "",
+    "reply_status": "not_generated",
+    "sent_at": null,
+    "sent_by": null,
+    "delivery_status": null,
+    "resolved_duplicates": "",
+    "crm_data": {
+      "contact": [
+        {
+          "temp_id": "c1",
+          "existing_id": null,
+          "name": "Elena Rodriguez",
+          "job_title": "CEO",
+          "email": "e.rodriguez@ecostream-tech.co.uk",
+          "phone": "+44 7700 900555",
+          "decision_power": "yes"
+        }
+      ],
+      "company": [
+        {
+          "temp_id": "co1",
+          "existing_id": null,
+          "name": "EcoStream Technologies Ltd",
+          "industry": "Manufacturing",
+          "size": "Unknown",
+          "location": "Unknown"
+        }
+      ],
+      "deal": [
+        {
+          "temp_id": "d1",
+          "existing_id": null,
+          "name": "EcoStream Technologies Ltd - Manufacturing Expansion Loan",
+          "value": 250000,
+          "currency": "GBP",
+          "stage": "Application",
+          "timeline": "Within 45 days",
+          "next_steps": "Discuss application in detail",
+          "competitors": []
+        }
+      ],
+      "ticket": {
+        "ticket_id": "T-0003",
+        "created_at": "2026-03-28T12:04:39.191812+00:00",
+        "source": "manual",
+        "summary": "EcoStream Technologies Ltd requested loan. Expected timeline: Within 45 days. Next steps: Discuss application in detail.",
+        "company_name": "EcoStream Technologies Ltd",
+        "timeline": "Within 45 days",
+        "next_steps": "Discuss application in detail",
+        "deal_type": "loan",
+        "primary_contact": "Elena Rodriguez",
+        "source_email": "e.rodriguez@ecostream-tech.co.uk",
+        "status": "rejected"
+      }
+    }
+  },
+  {
+    "ticket_id": "T-0004",
+    "created_at": "2026-03-28T13:07:34.133326+00:00",
+    "source": "manual",
+    "summary": "SwiftPath Logistics Ltd requested loan. Expected timeline: 48 Months. Next steps: Discuss collateral and repayment plan.",
+    "company_name": "SwiftPath Logistics Ltd",
+    "timeline": "48 Months",
+    "next_steps": "Discuss collateral and repayment plan",
+    "deal_type": "loan",
+    "crm_data": {
+      "contact": [
+        {
+          "temp_id": "c1",
+          "existing_id": null,
+          "name": "Marcus Thorne",
+          "job_title": "Chief Operations Officer",
+          "email": "m.thorne@swiftpath-logistics.co.uk",
+          "phone": "+44 7700 900888",
+          "decision_power": "Unknown"
+        }
+      ],
+      "company": [
+        {
+          "temp_id": "co1",
+          "existing_id": null,
+          "name": "SwiftPath Logistics Ltd",
+          "industry": "Logistics",
+          "size": "Unknown",
+          "location": "UK"
+        }
+      ],
+      "deal": [
+        {
+          "temp_id": "d1",
+          "existing_id": null,
+          "name": "Business Loan for EV Fleet and Warehouse Automation",
+          "value": 320000,
+          "currency": "GBP",
+          "stage": "Application",
+          "timeline": "48 Months",
+          "next_steps": "Discuss collateral and repayment plan",
+          "competitors": []
+        }
+      ],
+      "ticket": {
+        "ticket_id": "T-0004",
+        "created_at": "2026-03-28T13:07:34.133326+00:00",
+        "source": "manual",
+        "summary": "SwiftPath Logistics Ltd requested loan. Expected timeline: 48 Months. Next steps: Discuss collateral and repayment plan.",
+        "company_name": "SwiftPath Logistics Ltd",
+        "timeline": "48 Months",
+        "next_steps": "Discuss collateral and repayment plan",
+        "deal_type": "loan",
+        "primary_contact": "Marcus Thorne"
+      }
+    }
+  },
+  {
+    "ticket_id": "T-0005",
+    "created_at": "2026-03-29T18:38:58.686093+00:00",
+    "source": "email",
+    "summary": "Heritage Stay Ltd requested credit. Expected timeline: 60 Months. Next steps: Site visit or call at convenience..",
+    "company_name": "Heritage Stay Ltd",
+    "timeline": "60 Months",
+    "next_steps": "Site visit or call at convenience.",
+    "deal_type": "credit",
+    "crm_data": {
+      "contact": [
+        {
+          "temp_id": "c1",
+          "existing_id": null,
+          "name": "Sarah Jenkins",
+          "job_title": "Managing Director",
+          "email": "koroche.yai@gmail.com",
+          "phone": "+44 7700 900222",
+          "decision_power": "Unknown"
+        }
+      ],
+      "company": [
+        {
+          "temp_id": "co1",
+          "existing_id": null,
+          "name": "Heritage Stay Ltd",
+          "industry": "Hospitality",
+          "size": "Unknown",
+          "location": "Cotswolds"
+        }
+      ],
+      "deal": [
+        {
+          "temp_id": "d1",
+          "existing_id": null,
+          "name": "Property Expansion Loan",
+          "value": 120000,
+          "currency": "GBP",
+          "stage": "Application",
+          "timeline": "60 Months",
+          "next_steps": "Site visit or call at convenience.",
+          "competitors": []
+        }
+      ],
+      "ticket": {
+        "ticket_id": "T-0005",
+        "created_at": "2026-03-29T18:38:58.686093+00:00",
+        "source": "email",
+        "summary": "Heritage Stay Ltd requested credit. Expected timeline: 60 Months. Next steps: Site visit or call at convenience..",
+        "company_name": "Heritage Stay Ltd",
+        "timeline": "60 Months",
+        "next_steps": "Site visit or call at convenience.",
+        "deal_type": "credit",
+        "primary_contact": "Sarah Jenkins"
+      }
+    }
+  },
+  {
+    "ticket_id": "T-0006",
+    "created_at": "2026-03-29T18:52:58.423166+00:00",
+    "source": "email",
+    "source_email": "koroche.yai@gmail.com",
+    "idempotency_key": null,
+    "status": "replied",
+    "summary": "Nova Retail Tech Ltd requested credit. Expected timeline: 18 Months. Next steps: Discuss how capital injection will move towards Series A funding..",
+    "raw_summary": "Nova Retail Tech Ltd requested credit. Expected timeline: 18 Months. Next steps: Discuss how capital injection will move towards Series A funding..",
+    "company_name": "Nova Retail Tech Ltd",
+    "timeline": "18 Months",
+    "next_steps": "Discuss how capital injection will move towards Series A funding.",
+    "deal_type": "credit",
+    "confidence": {
+      "overall": 0.0,
+      "contacts": 0.0,
+      "companies": 0.0,
+      "deals": 0.0
+    },
+    "duplicates": {
+      "companies": [],
+      "contacts": []
+    },
+    "review_notes": "Generated from UI",
+    "reply_draft": "Subject: Credit Application Received: Nova Retail Tech Ltd\n\nDear Team at Nova Retail Tech Ltd,\n\nThank you for submitting your credit application to FinServe. We have successfully received your request regarding the proposed 18-month credit facility.\n\nOur investment committee has begun a formal review of your materials. We are particularly interested in your strategic roadmap and look forward to discussing how this specific capital injection will facilitate your transition toward a successful Series A funding round. \n\nPlease note that our team will conduct a thorough assessment of the provided financial data and market positioning. We will revert to you shortly with any clarifying questions or to outline the next steps in our due diligence process.\n\nWe appreciate the opportunity to evaluate this partnership and will be in touch soon with an update on your application status.\n\nBest regards,\n\nThe Credit Analysis Team\nFinServe \nwww.finserve.com",
+    "reply_status": "sent",
+    "sent_at": "2026-03-30T11:30:22.971456+00:00",
+    "sent_by": "reviewer",
+    "delivery_status": "sent",
+    "resolved_duplicates": "",
+    "crm_data": {
+      "contact": [
+        {
+          "temp_id": "c1",
+          "existing_id": null,
+          "name": "James Chen",
+          "job_title": "CEO",
+          "email": "koroche.yai@gmail.com",
+          "phone": "Unknown",
+          "decision_power": "yes"
+        }
+      ],
+      "company": [
+        {
+          "temp_id": "co1",
+          "existing_id": null,
+          "name": "Nova Retail Tech Ltd",
+          "industry": "Retail Technology",
+          "size": "Unknown",
+          "location": "Unknown"
+        }
+      ],
+      "deal": [
+        {
+          "temp_id": "d1",
+          "existing_id": null,
+          "name": "Nova Retail Tech - Digital Infrastructure & Market Expansion",
+          "value": 75000,
+          "currency": "GBP",
+          "stage": "Application",
+          "timeline": "18 Months",
+          "next_steps": "Discuss how capital injection will move towards Series A funding.",
+          "competitors": []
+        }
+      ],
+      "ticket": {
+        "ticket_id": "T-0006",
+        "created_at": "2026-03-29T18:52:58.423166+00:00",
+        "source": "email",
+        "summary": "Nova Retail Tech Ltd requested credit. Expected timeline: 18 Months. Next steps: Discuss how capital injection will move towards Series A funding..",
+        "company_name": "Nova Retail Tech Ltd",
+        "timeline": "18 Months",
+        "next_steps": "Discuss how capital injection will move towards Series A funding.",
+        "deal_type": "credit",
+        "primary_contact": "James Chen",
+        "source_email": "koroche.yai@gmail.com",
+        "status": "replied"
+      }
+    }
+  },
+  {
+    "ticket_id": "T-0007",
+    "created_at": "2026-03-30T11:38:09.200314+00:00",
+    "source": "portal",
+    "source_email": "koroche.yai@gmail.com",
+    "idempotency_key": null,
+    "status": "replied",
+    "summary": "Nova Retail Tech Ltd requested credit. Expected timeline: 18 Months. Next steps: Discuss loan details.",
+    "raw_summary": "Subject:\u00a0Loan Application: Digital Infrastructure & Market Expansion \u2013 Nova Retail Tech\nTo:\u00a0FinTech Lending Team, Growth Capital Partners\u00a0From:\u00a0James Chen, Founder/CEO, Nova Retail Tech Ltd\nDear Sir/Madam,\nI am writing to apply for a\u00a0GBP 75,000\u00a0business loan to accelerate the growth of Nova Retail Tech. After achieving a 150% year-on-year increase in our user base, we are looking to capitalize on our current momentum by upgrading our core platform and expanding into the European market.\nPurpose of Funds:\nSoftware Development:\u00a0Hiring two senior backend developers to enhance platform stability.\nLocalization:\u00a0Translating and adapting our interface for the French and German markets.\nCustomer Acquisition:\u00a0Increasing our monthly ad spend on LinkedIn and Google Ads.\nBusiness Context:\nCurrent Monthly Recurring Revenue (MRR):\u00a0GBP 45,000\nCustomer Acquisition Cost (CAC):\u00a0GBP 210\nRequested Amount:\u00a0GBP 75,000\nPreferred Term:\u00a018 Months (Short-term growth capital)\nWe have a clean credit history and a highly scalable business model. I look forward to discussing how this injection of capital will move us toward our goal of a Series A funding round next year.\nKind regards,\nJames Chen\u00a0CEO, Nova Retail Tech Ltd Email: j.chen@novatech.io\nOption 3: Manufacturing & Sustainability (Green Energy Transition)\nTone:\u00a0Serious, established, and forward-thinking.\nSubject:\u00a0Capital Expenditure Loan Request \u2013 Precision Engineering Ltd\nTo:\u00a0Relationship Manager, National Business Bank\u00a0From:\u00a0Robert Miller, Operations Director, Precision Engineering Ltd\nDear Credit Team,\nI am submitting this request for a\u00a0GBP 450,000\u00a0asset finance loan on behalf of Precision Engineering Ltd. To remain competitive in the aerospace sector and meet new ESG (Environmental, Social, and Governance) requirements from our Tier-1 clients, we must transition to energy-efficient manufacturing processes.\nThe loan will be utilized for:\nSolar Array Installation:\u00a0200kW rooftop solar system to reduce energy overheads by 30%.\nNew Machinery:\u00a0Replacing two legacy CNC machines with high-precision, low-energy models.\nStaff Training:\u00a0Certification for our team on the new eco-standard equipment.\nFinancial Overview:\nAnnual Turnover:\u00a0GBP 5.8M\nEBITDA:\u00a0GBP 620,000\nRequested Amount:\u00a0GBP 450,000\nRepayment Plan:\u00a048 months with a 3-month capital repayment holiday.\nWe believe this investment is critical for our long-term sustainability and contract retention. All technical specifications and energy-saving audits are attached for your review.\nSincerely,\nRobert Miller\u00a0Operations Director, Precision Engineering Ltd Phone: +44 7700 900444",
+    "company_name": "Nova Retail Tech Ltd",
+    "timeline": "18 Months",
+    "next_steps": "Discuss loan details",
+    "deal_type": "credit",
+    "confidence": {
+      "overall": 0.9,
+      "contacts": 0.95,
+      "companies": 0.9,
+      "deals": 0.95
+    },
+    "duplicates": {
+      "companies": [
+        {
+          "input_name": "Nova Retail Tech Ltd",
+          "matched_id": "CO-2037",
+          "matched_name": "Nova Retail Tech Ltd",
+          "score": 100.0
+        }
+      ],
+      "contacts": [
+        {
+          "input_name": "James Chen",
+          "matched_id": "C-1040",
+          "matched_name": "James Chen",
+          "score": 100.0,
+          "reason": "name_fuzzy"
+        }
+      ]
+    },
+    "review_notes": "Generated from UI",
+    "reply_draft": "Dear James,\n\nThank you for submitting your business loan application for Nova Retail Tech Ltd. We have received your request for GBP 75,000 to support your digital infrastructure upgrades and European market expansion.\n\nOur credit team is currently reviewing the financial details and business context provided, including your MRR and CAC metrics. We understand the importance of this capital for your upcoming growth milestones and your trajectory toward a Series A round.\n\nWe will conduct a thorough assessment of your application and aim to provide you with an update or request further documentation within the next 3\u20135 business days. Please note that this acknowledgment does not constitute a formal approval of credit.\n\nWe appreciate the opportunity to learn more about Nova Retail Tech and will be in touch shortly.\n\nKind regards,\n\nThe Lending Team\nGrowth Capital Partners",
+    "reply_status": "sent",
+    "sent_at": "2026-03-30T12:28:59.168740+00:00",
+    "sent_by": "CEO I Me Myself",
+    "delivery_status": "sent",
+    "resolved_duplicates": "",
+    "crm_data": {
+      "contact": [
+        {
+          "temp_id": "c1",
+          "existing_id": null,
+          "name": "James Chen",
+          "job_title": "Founder/CEO",
+          "email": "j.chen@novatech.io",
+          "phone": "Unknown",
+          "decision_power": "yes"
+        },
+        {
+          "temp_id": "c2",
+          "existing_id": null,
+          "name": "Robert Miller",
+          "job_title": "Operations Director",
+          "email": "Unknown",
+          "phone": "+44 7700 900444",
+          "decision_power": "yes"
+        }
+      ],
+      "company": [
+        {
+          "temp_id": "co1",
+          "existing_id": null,
+          "name": "Nova Retail Tech Ltd",
+          "industry": "Retail",
+          "size": "Unknown",
+          "location": "Unknown"
+        },
+        {
+          "temp_id": "co2",
+          "existing_id": null,
+          "name": "Precision Engineering Ltd",
+          "industry": "Manufacturing",
+          "size": "Unknown",
+          "location": "Unknown"
+        }
+      ],
+      "deal": [
+        {
+          "temp_id": "d1",
+          "existing_id": null,
+          "name": "Nova Retail Tech - Digital Infrastructure & Market Expansion",
+          "value": 75000,
+          "currency": "GBP",
+          "stage": "Application",
+          "timeline": "18 Months",
+          "next_steps": "Discuss loan details",
+          "competitors": []
+        },
+        {
+          "temp_id": "d2",
+          "existing_id": null,
+          "name": "Precision Engineering - Capital Expenditure Loan",
+          "value": 450000,
+          "currency": "GBP",
+          "stage": "Application",
+          "timeline": "48 months",
+          "next_steps": "Review technical specifications and energy-saving audits",
+          "competitors": []
+        }
+      ],
+      "ticket": {
+        "ticket_id": "T-0007",
+        "created_at": "2026-03-30T11:38:09.200314+00:00",
+        "source": "portal",
+        "summary": "Nova Retail Tech Ltd requested credit. Expected timeline: 18 Months. Next steps: Discuss loan details.",
+        "company_name": "Nova Retail Tech Ltd",
+        "timeline": "18 Months",
+        "next_steps": "Discuss loan details",
+        "deal_type": "credit",
+        "primary_contact": "James Chen",
+        "source_email": "koroche.yai@gmail.com",
+        "status": "replied"
+      }
+    }
+  }
+]

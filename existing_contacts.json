@@ -1,0 +1,38 @@
+[
+  {
+    "contact_id": "C-1037",
+    "name": "Daniel Mercer",
+    "job_title": "Managing Director",
+    "email": "daniel.mercer@northbridge-retail.co.uk",
+    "phone": "+44 7700 900123",
+    "decision_power": "yes",
+    "company_id": "CO-2034"
+  },
+  {
+    "contact_id": "C-1038",
+    "name": "Elena Rodriguez",
+    "job_title": "CEO",
+    "email": "e.rodriguez@ecostream-tech.co.uk",
+    "phone": "+44 7700 900555",
+    "decision_power": "yes",
+    "company_id": "CO-2035"
+  },
+  {
+    "contact_id": "C-1039",
+    "name": "Sarah Jenkins",
+    "job_title": "Managing Director",
+    "email": "koroche.yai@gmail.com",
+    "phone": "+44 7700 900222",
+    "decision_power": "Unknown",
+    "company_id": "CO-2036"
+  },
+  {
+    "contact_id": "C-1040",
+    "name": "James Chen",
+    "job_title": "CEO",
+    "email": "koroche.yai@gmail.com",
+    "phone": "Unknown",
+    "decision_power": "yes",
+    "company_id": "CO-2037"
+  }
+]

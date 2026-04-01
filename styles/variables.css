@@ -1,0 +1,41 @@
+:root {
+    --font-display: "Space Grotesk", "Segoe UI", sans-serif;
+    --font-body: "Manrope", "Segoe UI", sans-serif;
+
+    --bg-page: #f3f5f8;
+    --bg-surface: #ffffff;
+    --bg-surface-2: #f9fbff;
+    --bg-hero: linear-gradient(125deg, #0f172a 0%, #1d4ed8 55%, #06b6d4 100%);
+
+    --text-primary: #0b1324;
+    --text-secondary: #42506a;
+    --text-inverse: #f8fafc;
+
+    --border-subtle: #d7e0ec;
+    --border-strong: #9fb5d1;
+
+    --brand-600: #2563eb;
+    --brand-700: #1d4ed8;
+    --accent-500: #0ea5e9;
+    --success-600: #16a34a;
+    --warning-600: #ea580c;
+    --danger-600: #dc2626;
+
+    --shadow-sm: 0 6px 18px rgba(15, 23, 42, 0.08);
+    --shadow-md: 0 14px 30px rgba(15, 23, 42, 0.12);
+
+    --radius-sm: 10px;
+    --radius-md: 14px;
+    --radius-lg: 18px;
+
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-5: 1.25rem;
+    --space-6: 1.5rem;
+    --space-8: 2rem;
+
+    --transition-fast: 150ms ease;
+    --transition-base: 220ms ease;
+}

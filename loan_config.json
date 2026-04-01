@@ -1,0 +1,15 @@
+{
+  "source": "email",
+  "dry_run": false,
+  "poll_interval_seconds": 60,
+  "imap": {
+    "host": "imap.gmail.com",
+    "port": 993,
+    "username": "",
+    "password": "",
+    "mailbox": "INBOX"
+  },
+  "api": {
+    "extract_apply_url": "http://localhost:8000/extract-and-apply"
+  }
+}

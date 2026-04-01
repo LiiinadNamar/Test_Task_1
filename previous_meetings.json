@@ -1,0 +1,38 @@
+[
+  {
+    "meeting_id": "M-4027",
+    "contact_name": "Maya Patel",
+    "company_name": "Astra Manufacturing",
+    "timestamp": "2025-01-01T12:00:00Z",
+    "summary": "Had a meeting with Maya Patel, CMO at Astra Manufacturing. They are a FinTech company (~Mid size) based in Mumbai, India. They need a solution to improve automation and analytics across marketing and sales. Budget discussed: EUR 85426. Timeline: next quarter. Next: Share pricing. Contact is a decision-maker.",
+    "outcome": "Meeting recap generated for Astra Manufacturing",
+    "deal_linked": "D-3027"
+  },
+  {
+    "meeting_id": "M-4028",
+    "contact_name": "Omar Khalid",
+    "company_name": "GrowthTech",
+    "timestamp": "2025-01-01T12:00:00Z",
+    "summary": "Had a meeting with Omar Khalid, Head of Growth at GrowthTech. They are a SaaS company (~SMB size) based in Berlin, Germany. They need a solution to improve automation and analytics across marketing and sales. They are evaluating Marketo as an alternative. Next: Send proposal. Contact is an influencer but not final decision authority.",
+    "outcome": "Meeting recap generated for GrowthTech",
+    "deal_linked": "D-3028"
+  },
+  {
+    "meeting_id": "M-4029",
+    "contact_name": "Omar Khalid",
+    "company_name": "GreenLine Energy",
+    "timestamp": "2025-01-01T12:00:00Z",
+    "summary": "Had a meeting with Omar Khalid, CTO at GreenLine Energy. They are a Energy company (~SMB size) based in Bengaluru, India. They need a solution to improve automation and analytics across marketing and sales. Budget discussed: GBP 23277. They are evaluating Pipedrive as an alternative. Timeline: Q4 2025. Next: Send proposal. Contact is a decision-maker.",
+    "outcome": "Meeting recap generated for GreenLine Energy",
+    "deal_linked": "D-3029"
+  },
+  {
+    "meeting_id": "M-4030",
+    "contact_name": "Elena Garcia",
+    "company_name": "GreenLine Energy",
+    "timestamp": "2025-01-01T12:00:00Z",
+    "summary": "Had a meeting with Elena Garcia, Head of Sales at GreenLine Energy. They are a FinTech company (~SMB size) based in Bengaluru, India. They need a solution to improve automation and analytics across marketing and sales. Budget discussed: INR 47337. They are evaluating Oracle as an alternative. Next: Send proposal. Contact appears influential but may escalate decisions.",
+    "outcome": "Meeting recap generated for GreenLine Energy",
+    "deal_linked": "D-3030"
+  }
+]

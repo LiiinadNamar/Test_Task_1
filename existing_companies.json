@@ -1,0 +1,30 @@
+[
+  {
+    "company_id": "CO-2034",
+    "name": "Northbridge Retail Solutions Ltd",
+    "industry": "Retail",
+    "size": "Unknown",
+    "location": "Unknown"
+  },
+  {
+    "company_id": "CO-2035",
+    "name": "EcoStream Technologies Ltd",
+    "industry": "Manufacturing",
+    "size": "Unknown",
+    "location": "Unknown"
+  },
+  {
+    "company_id": "CO-2036",
+    "name": "Heritage Stay Ltd",
+    "industry": "Hospitality",
+    "size": "Unknown",
+    "location": "Cotswolds"
+  },
+  {
+    "company_id": "CO-2037",
+    "name": "Nova Retail Tech Ltd",
+    "industry": "Retail Technology",
+    "size": "Unknown",
+    "location": "Unknown"
+  }
+]
