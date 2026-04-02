@@ -53,5 +53,51 @@
     "timeline": "18 Months",
     "next_steps": "Discuss how capital injection will move towards Series A funding.",
     "competitors": []
+  },
+  {
+    "deal_id": "D-3040",
+    "company_name": "Precision Engineering Ltd",
+    "deal_name": "Asset Finance Loan for Precision Engineering Ltd",
+    "value": 450000,
+    "currency": "GBP",
+    "stage": "Unknown",
+    "timeline": "58 months",
+    "next_steps": "Review of technical specifications and energy-saving audits.",
+    "competitors": []
+  },
+  {
+    "deal_id": "D-3041",
+    "company_name": "Orion Talent Solutions Ltd",
+    "deal_name": "Business Loan for European Expansion",
+    "value": 95000,
+    "currency": "GBP",
+    "stage": "Application",
+    "timeline": "24 Months",
+    "next_steps": "Meeting to discuss loan application",
+    "competitors": []
+  },
+  {
+    "deal_id": "D-3042",
+    "company_name": "Urban Brew Coffee Ltd",
+    "deal_name": "Business Loan Application - Urban Brew Coffee Ltd Expansion",
+    "value": 115000,
+    "currency": "GBP",
+    "stage": "Application",
+    "timeline": "36 months",
+    "next_steps": "Discuss collateral and terms",
+    "competitors": []
+  },
+  {
+    "deal_id": "D-3043",
+    "company_name": "BuildCraft Solutions Ltd",
+    "deal_name": "Funding Request for Project ",
+    "value": 280000,
+    "currency": "GBP",
+    "stage": "Unknown",
+    "timeline": "48 months",
+    "next_steps": "Application process",
+    "competitors": [
+      "ttt"
+    ]
   }
 ]

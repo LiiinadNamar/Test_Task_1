@@ -395,5 +395,516 @@
         "status": "replied"
       }
     }
+  },
+  {
+    "ticket_id": "T-0008",
+    "created_at": "2026-04-02T10:33:23.959802+00:00",
+    "source": "email",
+    "source_email": "koroche.yai@gmail.com",
+    "idempotency_key": "<CA+nPrjJcDQ_E9ZLz3cfi0Hs=kYT7FAO4_-xusb+VYYe-XVsYCA@mail.gmail.com>",
+    "status": "replied",
+    "summary": "Orion Talent Solutions Ltd requested credit. Expected timeline: 24 Months. Next steps: Meeting to discuss loan application.",
+    "raw_summary": "Subject: Fwd: Loan Application for Strategic Growth \u2013 Orion Talent Solutions Ltd\nFrom: Daniil Kern <koroche.yai@gmail.com>\n\n---------- Forwarded message ---------\r\n\u041e\u0442: Daniil Kern <koroche.yai@gmail.com>\r\nDate: \u0441\u0440, 1 \u0430\u043f\u0440. 2026\u202f\u0433. \u0432 23:04\r\nSubject: Loan Application for Strategic Growth \u2013 Orion Talent Solutions Ltd\r\nTo: liinadnamar@gmail.com <liinadnamar@gmail.com>\r\n\r\n\r\nDear Credit Committee,\r\n\r\nI hope you are well. My name is *David Sterling*, and I am the Founder\r\nof *Orion\r\nTalent Solutions Ltd*, a specialist recruitment firm serving the renewable\r\nenergy and green technology sectors. I am writing to formally request a\r\nbusiness loan of *GBP 95,000* to facilitate our expansion into the European\r\nmarket.\r\n\r\nFollowing a highly successful year where we doubled our placement volume,\r\nwe have identified a significant gap in the market for specialized\r\nheadhunting in the Benelux region. To capture this opportunity, we need to\r\nscale our internal team and upgrade our digital infrastructure.\r\n\r\n*The loan will be utilized for:*\r\n\r\n   -\r\n\r\n   *Headcount Expansion:* Hiring three specialist multilingual consultants\r\n   to manage international accounts.\r\n   -\r\n\r\n   *Tech Stack Upgrade:* Implementing an AI-driven CRM and Applicant\r\n   Tracking System (ATS) to improve placement speed.\r\n   -\r\n\r\n   *Working Capital:* Managing the gap between consultant commissions and\r\n   the 60-day payment terms typical of our enterprise clients.\r\n\r\nFinancial Summary\r\nMetric Details\r\n*Annual Revenue (2025)* *GBP 1.2M*\r\n*Net Profit Margin* 18%\r\n*Current Liabilities* Nil\r\n*Requested Loan Amount* *GBP 95,000*\r\n*Desired Term* 24 Months\r\n*Preferred Structure* Monthly interest + principal installments\r\nExport to Sheets\r\n\r\n*Contact Information:*\r\n\r\n   -\r\n\r\n   *Full Name:* David Sterling\r\n   -\r\n\r\n   *Phone:* +44 7700 900333\r\n   -\r\n\r\n   *Email:* d.sterling@orion-talent.co.uk\r\n   -\r\n\r\n   *Company:* Orion Talent Solutions Ltd\r\n\r\nWe have maintained a 100% on-time payment record with all our current\r\nvendors and lease agreements. I have attached our most recent P&L statement\r\nand a summary of our existing high-value client contracts. I am available\r\nfor a meeting at your branch or a video call at your earliest convenience.\r\n\r\nThank you for your consideration and for supporting independent UK\r\nbusinesses.\r\n\r\nKind regards,\r\n\r\n*David Sterling* Principal Consultant Orion Talent Solutions Ltd Phone: +44\r\n7700 900333",
+    "company_name": "Orion Talent Solutions Ltd",
+    "timeline": "24 Months",
+    "next_steps": "Meeting to discuss loan application",
+    "deal_type": "credit",
+    "confidence": {
+      "overall": 0.9,
+      "contacts": 0.95,
+      "companies": 0.9,
+      "deals": 0.95
+    },
+    "duplicates": {
+      "companies": [],
+      "contacts": []
+    },
+    "review_notes": "Generated from UI",
+    "reply_draft": "Dear Mr. Sterling,\nThank you for providing the detailed proposal and financial documentation regarding Orion Talent Solutions Ltd\u2019s expansion into the European market. We appreciate the opportunity to review your request for a GBP 95,000 business loan.\n\nAfter a thorough assessment of the application against our current lending criteria and risk appetite for the recruitment sector, I am writing to inform you that we are unable to approve your request at this time. \n\nPlease be assured that this decision is based on our internal credit assessment frameworks and does not reflect a lack of confidence in your business model or the success you have achieved within the renewable energy sector. We recognize the significant growth Orion Talent Solutions Ltd has demonstrated over the past year.\n\nWe appreciate your interest in our financial services and wish you and your team continued success with your international expansion.\n\nKind regards,\n\nThe Credit Team\nFinServe Financial Services",
+    "reply_status": "sent",
+    "sent_at": "2026-04-02T10:35:03.473443+00:00",
+    "sent_by": "Me CEO",
+    "delivery_status": "sent",
+    "resolved_duplicates": "",
+    "crm_data": {
+      "contact": [
+        {
+          "temp_id": "c1",
+          "existing_id": null,
+          "name": "David Sterling",
+          "job_title": "Founder",
+          "email": "d.sterling@orion-talent.co.uk",
+          "phone": "+44 7700 900333",
+          "decision_power": "Unknown"
+        }
+      ],
+      "company": [
+        {
+          "temp_id": "co1",
+          "existing_id": null,
+          "name": "Orion Talent Solutions Ltd",
+          "industry": "Recruitment",
+          "size": "Unknown",
+          "location": "Unknown"
+        }
+      ],
+      "deal": [
+        {
+          "temp_id": "d1",
+          "existing_id": null,
+          "name": "Loan for Strategic Growth - Orion Talent Solutions Ltd",
+          "value": 95000,
+          "currency": "GBP",
+          "stage": "Unknown",
+          "timeline": "24 Months",
+          "next_steps": "Meeting to discuss loan application",
+          "competitors": []
+        }
+      ],
+      "ticket": {
+        "ticket_id": "T-0008",
+        "created_at": "2026-04-02T10:33:23.959802+00:00",
+        "source": "email",
+        "summary": "Orion Talent Solutions Ltd requested credit. Expected timeline: 24 Months. Next steps: Meeting to discuss loan application.",
+        "company_name": "Orion Talent Solutions Ltd",
+        "timeline": "24 Months",
+        "next_steps": "Meeting to discuss loan application",
+        "deal_type": "credit",
+        "primary_contact": "David Sterling",
+        "source_email": "koroche.yai@gmail.com",
+        "status": "replied"
+      }
+    }
+  },
+  {
+    "ticket_id": "T-0009",
+    "created_at": "2026-04-02T10:36:36.633630+00:00",
+    "source": "manual",
+    "source_email": "d.sterling@orion-talent.co.uk",
+    "idempotency_key": null,
+    "status": "approved",
+    "summary": "Orion Talent Solutions Ltd requested loan. Expected timeline: 24 Months. Next steps: Meeting to discuss loan application.",
+    "raw_summary": "Dear Credit Committee,\n\nI hope you are well. My name is David Sterling, and I am the Founder of Orion Talent Solutions Ltd, a specialist recruitment firm serving the renewable energy and green technology sectors. I am writing to formally request a business loan of GBP 95,000 to facilitate our expansion into the European market.\n\nFollowing a highly successful year where we doubled our placement volume, we have identified a significant gap in the market for specialized headhunting in the Benelux region. To capture this opportunity, we need to scale our internal team and upgrade our digital infrastructure.\n\nThe loan will be utilized for:\n\nHeadcount Expansion: Hiring three specialist multilingual consultants to manage international accounts.\n\nTech Stack Upgrade: Implementing an AI-driven CRM and Applicant Tracking System (ATS) to improve placement speed.\n\nWorking Capital: Managing the gap between consultant commissions and the 60-day payment terms typical of our enterprise clients.\n\nFinancial Summary\n\nMetric\tDetails\nAnnual Revenue (2025)\tGBP 1.2M\nNet Profit Margin\t18%\nCurrent Liabilities\tNil\nRequested Loan Amount\tGBP 95,000\nDesired Term\t24 Months\nPreferred Structure\tMonthly interest + principal installments\nExport to Sheets\nContact Information:\n\nFull Name: David Sterling\n\nPhone: +44 7700 900333\n\nEmail: d.sterling@orion-talent.co.uk\n\nCompany: Orion Talent Solutions Ltd\n\nWe have maintained a 100% on-time payment record with all our current vendors and lease agreements. I have attached our most recent P&L statement and a summary of our existing high-value client contracts. I am available for a meeting at your branch or a video call at your earliest convenience.\n\nThank you for your consideration and for supporting independent UK businesses.\n\nKind regards,\n\nDavid Sterling Principal Consultant Orion Talent Solutions Ltd Phone: +44 7700 900333",
+    "company_name": "Orion Talent Solutions Ltd",
+    "timeline": "24 Months",
+    "next_steps": "Meeting to discuss loan application",
+    "deal_type": "loan",
+    "confidence": {
+      "overall": 0.0,
+      "contacts": 0.0,
+      "companies": 0.0,
+      "deals": 0.0
+    },
+    "duplicates": {
+      "companies": [],
+      "contacts": []
+    },
+    "review_notes": "Good",
+    "reply_draft": "",
+    "reply_status": "not_generated",
+    "sent_at": null,
+    "sent_by": null,
+    "delivery_status": null,
+    "resolved_duplicates": "",
+    "crm_data": {
+      "contact": [
+        {
+          "temp_id": "c1",
+          "existing_id": null,
+          "name": "David Sterling",
+          "job_title": "Founder",
+          "email": "d.sterling@orion-talent.co.uk",
+          "phone": "+44 7700 900333",
+          "decision_power": "yes"
+        }
+      ],
+      "company": [
+        {
+          "temp_id": "co1",
+          "existing_id": null,
+          "name": "Orion Talent Solutions Ltd",
+          "industry": "Recruitment",
+          "size": "Unknown",
+          "location": "United Kingdom"
+        }
+      ],
+      "deal": [
+        {
+          "temp_id": "d1",
+          "existing_id": null,
+          "name": "Business Loan for European Expansion",
+          "value": "95000",
+          "currency": "GBP",
+          "stage": "Application",
+          "timeline": "24 Months",
+          "next_steps": "Meeting to discuss loan application",
+          "competitors": ""
+        }
+      ],
+      "ticket": {
+        "ticket_id": "T-0009",
+        "created_at": "2026-04-02T10:36:36.633630+00:00",
+        "source": "manual",
+        "summary": "Orion Talent Solutions Ltd requested loan. Expected timeline: 24 Months. Next steps: Meeting to discuss loan application.",
+        "company_name": "Orion Talent Solutions Ltd",
+        "timeline": "24 Months",
+        "next_steps": "Meeting to discuss loan application",
+        "deal_type": "loan",
+        "primary_contact": "David Sterling",
+        "source_email": "d.sterling@orion-talent.co.uk",
+        "status": "approved"
+      }
+    }
+  },
+  {
+    "ticket_id": "T-0010",
+    "created_at": "2026-04-02T10:38:06.387095+00:00",
+    "source": "portal",
+    "source_email": "",
+    "idempotency_key": null,
+    "status": "pending_review",
+    "summary": "Visionary Media Group requested loan. Expected timeline: 36 Months. Next steps: Unknown.",
+    "raw_summary": "Creative Agency & Media Production\nLoan Application: Production Equipment & Studio Expansion \u2013 Visionary Media Group\nTo:\u00a0Business Lending Division, Creative Capital UK\u00a0From:\u00a0Chloe Vance, Creative Director\nDear Loans Committee,\nI am writing to submit a formal request for a business loan of\u00a0GBP 140,000\u00a0for\u00a0Visionary Media Group. Over the past 12 months, our agency has shifted from boutique social media management to high-end commercial video production, securing three major retail brands as retainer clients.\nTo fulfill these contracts and bring our post-production in-house, we require an investment in hardware and high-speed infrastructure.\nPrimary use of funds:\nEquipment:\u00a0Purchasing two 8K cinema camera kits and professional lighting rigs.\nInfrastructure:\u00a0Building a dedicated server room for secure, high-speed rendering and data storage.\nTalent:\u00a0Hiring an in-house Senior Editor to reduce our reliance on expensive freelance contractors.\nBusiness Financials:\nAnnual Turnover:\u00a0GBP 1.1M\nProjected Revenue Growth:\u00a0+35% with in-house capabilities.\nRequested Amount:\u00a0GBP 140,000\nPreferred Term:\u00a036 Months\nOur current pipeline of signed contracts for Q3 and Q4 provides a strong repayment guarantee. I have attached our portfolio and a detailed breakdown of the equipment costs.\nKind regards,\nChloe Vance\u00a0Creative Director, Visionary Media Group Phone: +44 7700 900667",
+    "company_name": "Visionary Media Group",
+    "timeline": "36 Months",
+    "next_steps": "Unknown",
+    "deal_type": "loan",
+    "confidence": {
+      "overall": 0.9,
+      "contacts": 0.95,
+      "companies": 0.9,
+      "deals": 0.95
+    },
+    "duplicates": {
+      "companies": [],
+      "contacts": [
+        {
+          "input_name": "Chloe Vance",
+          "matched_id": "C-1041",
+          "matched_name": "Robert Miller",
+          "score": 100,
+          "reason": "email_exact"
+        }
+      ]
+    },
+    "review_notes": "",
+    "reply_draft": "",
+    "reply_status": "not_generated",
+    "sent_at": null,
+    "sent_by": null,
+    "delivery_status": null,
+    "resolved_duplicates": "",
+    "crm_data": {
+      "contact": [
+        {
+          "temp_id": "c1",
+          "existing_id": null,
+          "name": "Chloe Vance",
+          "job_title": "Creative Director",
+          "email": "Unknown",
+          "phone": "+44 7700 900667",
+          "decision_power": "Unknown"
+        }
+      ],
+      "company": [
+        {
+          "temp_id": "co1",
+          "existing_id": null,
+          "name": "Visionary Media Group",
+          "industry": "Creative Agency & Media Production",
+          "size": "Unknown",
+          "location": "Unknown"
+        }
+      ],
+      "deal": [
+        {
+          "temp_id": "d1",
+          "existing_id": null,
+          "name": "Production Equipment & Studio Expansion",
+          "value": 140000,
+          "currency": "GBP",
+          "stage": "Unknown",
+          "timeline": "36 Months",
+          "next_steps": "Unknown",
+          "competitors": []
+        }
+      ],
+      "ticket": {
+        "ticket_id": "T-0010",
+        "created_at": "2026-04-02T10:38:06.387095+00:00",
+        "source": "portal",
+        "summary": "Visionary Media Group requested loan. Expected timeline: 36 Months. Next steps: Unknown.",
+        "company_name": "Visionary Media Group",
+        "timeline": "36 Months",
+        "next_steps": "Unknown",
+        "deal_type": "loan",
+        "primary_contact": "Chloe Vance",
+        "source_email": "",
+        "status": "pending_review"
+      }
+    }
+  },
+  {
+    "ticket_id": "T-0011",
+    "created_at": "2026-04-02T10:59:50.562347+00:00",
+    "source": "email",
+    "source_email": "liinadnamar@gmail.com",
+    "idempotency_key": "<CA+nPrj+AKUdRSBPZhby_HjGXy72ZvuHRWdXQ3FD3pj-z_uMo2w@mail.gmail.com>",
+    "status": "replied",
+    "summary": "Urban Brew Coffee Ltd requested loan. Expected timeline: 36 months. Next steps: Discuss collateral and terms.",
+    "raw_summary": "Subject: Business Loan Application \u2014 expansion of Urban Brew Coffee Ltd\nFrom: Daniil Kern <koroche.yai@gmail.com>\n\nDear Sir/Madam,\r\n\r\nI am writing to formally request a business loan of *GBP 115,000* to\r\nsupport the expansion of Urban Brew Coffee Ltd. Following the success of\r\nour first two locations in Bristol, which have reached full capacity and\r\nconsistent profitability, we have secured a prime lease for a third site in\r\nthe city center.\r\n\r\nThe requested funds will be used for the interior fit-out of the new\r\npremises, the purchase of commercial-grade espresso machines and kitchen\r\nequipment, and initial staff recruitment and training.\r\n\r\nLast year, our company achieved an annual turnover of *GBP 640,000* with a\r\nhealthy net profit margin. We are seeking a loan tenor of *36 months* with\r\nmonthly installments. We expect the new location to be operational within\r\n60 days of funding, significantly increasing our regional market share.\r\n\r\nI have attached our business plan and three years of financial accounts for\r\nyour review. I am available for a meeting at your convenience to discuss\r\nthe collateral and terms.\r\n\r\nKind regards,\r\n\r\n*Alice Thorne* Director, Urban Brew Coffee Ltd Phone: +44 7700 900111\r\nEmail: a.thorne@urbanbrew.co.uk",
+    "company_name": "Urban Brew Coffee Ltd",
+    "timeline": "36 months",
+    "next_steps": "Discuss collateral and terms",
+    "deal_type": "loan",
+    "confidence": {
+      "overall": 0.9,
+      "contacts": 0.95,
+      "companies": 0.9,
+      "deals": 0.95
+    },
+    "duplicates": {
+      "companies": [
+        {
+          "input_name": "Urban Brew Coffee Ltd",
+          "matched_id": "CO-2040",
+          "matched_name": "Urban Brew Coffee Ltd",
+          "score": 100.0
+        }
+      ],
+      "contacts": [
+        {
+          "input_name": "Alice Thorne",
+          "matched_id": "C-1043",
+          "matched_name": "Alice Thorne",
+          "score": 100,
+          "reason": "email_exact"
+        }
+      ]
+    },
+    "review_notes": "Generated from UI",
+    "reply_draft": "Dear Ms. Thorne,\n\nThank you for submitting your business loan application for GBP 115,000 to support the expansion of Urban Brew Coffee Ltd. We have successfully received your business plan and the accompanying financial accounts for the past three years.\n\nYour application is currently under consideration by our credit assessment team. We understand the importance of the 60-day timeline for your new city center location and will conduct a thorough review of your company\u2019s financial performance and the proposed loan terms.\n\nPlease be advised that this email serves as an acknowledgment of receipt and does not constitute a formal approval of credit. A member of our lending team will contact you shortly to discuss the next steps or to request any additional documentation required for our due diligence process.\n\nWe appreciate your interest in our financial services and look forward to reviewing your proposal.\n\nKind regards,\n\nThe Commercial Lending Team\nFinServe",
+    "reply_status": "sent",
+    "sent_at": "2026-04-02T11:02:02.995634+00:00",
+    "sent_by": "Me CEO",
+    "delivery_status": "sent",
+    "resolved_duplicates": "",
+    "crm_data": {
+      "contact": [
+        {
+          "temp_id": "c1",
+          "existing_id": null,
+          "name": "Alice Thorne",
+          "job_title": "Director",
+          "email": "a.thorne@urbanbrew.co.uk",
+          "phone": "+44 7700 900111",
+          "decision_power": "Unknown"
+        }
+      ],
+      "company": [
+        {
+          "temp_id": "co1",
+          "existing_id": null,
+          "name": "Urban Brew Coffee Ltd",
+          "industry": "Coffee Shop/Retail",
+          "size": "Unknown",
+          "location": "Bristol"
+        }
+      ],
+      "deal": [
+        {
+          "temp_id": "d1",
+          "existing_id": null,
+          "name": "Business Loan Application - Urban Brew Coffee Ltd Expansion",
+          "value": 115000,
+          "currency": "GBP",
+          "stage": "Application",
+          "timeline": "36 months",
+          "next_steps": "Discuss collateral and terms",
+          "competitors": []
+        }
+      ],
+      "ticket": {
+        "ticket_id": "T-0011",
+        "created_at": "2026-04-02T10:59:50.562347+00:00",
+        "source": "email",
+        "summary": "Urban Brew Coffee Ltd requested loan. Expected timeline: 36 months. Next steps: Discuss collateral and terms.",
+        "company_name": "Urban Brew Coffee Ltd",
+        "timeline": "36 months",
+        "next_steps": "Discuss collateral and terms",
+        "deal_type": "loan",
+        "primary_contact": "Alice Thorne",
+        "source_email": "liinadnamar@gmail.com",
+        "status": "replied"
+      }
+    }
+  },
+  {
+    "ticket_id": "T-0012",
+    "created_at": "2026-04-02T11:03:19.014337+00:00",
+    "source": "portal",
+    "source_email": "t.omalley@buildcraft-solutions.co.uk",
+    "idempotency_key": null,
+    "status": "rejected",
+    "summary": "BuildCraft Solutions Ltd requested credit. Expected timeline: 48 months. Next steps: Await response regarding next steps in the application process..",
+    "raw_summary": "Funding Request for Project \"Skyline Residential\" \u2014 BuildCraft Solutions Ltd\nTo:\u00a0Credit Risk Department, Frontier Finance\u00a0From:\u00a0Thomas O\u2019Malley, Operations Manager\nDear Credit Team,\nI am writing on behalf of BuildCraft Solutions Ltd to request a credit facility of\u00a0GBP 280,000. Our firm has recently been awarded a significant contract as the lead contractor for a new residential development in Surrey, and we require additional liquidity to mobilize our teams and secure materials.\nThis loan is intended to finance the upfront purchase of structural steel and timber at current market prices to avoid inflation-linked costs. Furthermore, we intend to purchase a specialized heavy-duty excavator, which will reduce our long-term rental expenses by approximately 20% over the next two years.\nOur annual turnover for the previous fiscal year was\u00a0GBP 3.2M, and we currently maintain a low debt-to-equity ratio. We are proposing a repayment term of\u00a048 months\u00a0and can offer the new machinery as part of the security package.\nThank you for your consideration. I look forward to your response regarding the next steps in the application process.\nBest regards,\nThomas O\u2019Malley\u00a0Operations Manager, BuildCraft Solutions Ltd Phone: +44 7700 900222 Email: t.omalley@buildcraft-solutions.co.uk",
+    "company_name": "BuildCraft Solutions Ltd",
+    "timeline": "48 months",
+    "next_steps": "Await response regarding next steps in the application process.",
+    "deal_type": "credit",
+    "confidence": {
+      "overall": 0.9,
+      "contacts": 1.0,
+      "companies": 0.9,
+      "deals": 0.9
+    },
+    "duplicates": {
+      "companies": [],
+      "contacts": [
+        {
+          "input_name": "Thomas O\u2019Malley",
+          "matched_id": "C-1039",
+          "matched_name": "Sarah Jenkins",
+          "score": 100,
+          "reason": "phone_exact"
+        }
+      ]
+    },
+    "review_notes": "Cuz",
+    "reply_draft": "",
+    "reply_status": "not_generated",
+    "sent_at": null,
+    "sent_by": null,
+    "delivery_status": null,
+    "resolved_duplicates": "",
+    "crm_data": {
+      "contact": [
+        {
+          "temp_id": "c1",
+          "existing_id": null,
+          "name": "Thomas O\u2019Malley",
+          "job_title": "Operations Manager",
+          "email": "t.omalley@buildcraft-solutions.co.uk",
+          "phone": "+44 7700 900222",
+          "decision_power": "Unknown"
+        }
+      ],
+      "company": [
+        {
+          "temp_id": "co1",
+          "existing_id": null,
+          "name": "BuildCraft Solutions Ltd",
+          "industry": "Construction",
+          "size": "Unknown",
+          "location": "Unknown"
+        }
+      ],
+      "deal": [
+        {
+          "temp_id": "d1",
+          "existing_id": null,
+          "name": "Project \"Skyline Residential\" Credit Facility",
+          "value": 280000,
+          "currency": "GBP",
+          "stage": "Application",
+          "timeline": "48 months",
+          "next_steps": "Await response regarding next steps in the application process.",
+          "competitors": []
+        }
+      ],
+      "ticket": {
+        "ticket_id": "T-0012",
+        "created_at": "2026-04-02T11:03:19.014337+00:00",
+        "source": "portal",
+        "summary": "BuildCraft Solutions Ltd requested credit. Expected timeline: 48 months. Next steps: Await response regarding next steps in the application process..",
+        "company_name": "BuildCraft Solutions Ltd",
+        "timeline": "48 months",
+        "next_steps": "Await response regarding next steps in the application process.",
+        "deal_type": "credit",
+        "primary_contact": "Thomas O\u2019Malley",
+        "source_email": "t.omalley@buildcraft-solutions.co.uk",
+        "status": "rejected"
+      }
+    }
+  },
+  {
+    "ticket_id": "T-0013",
+    "created_at": "2026-04-02T11:05:04.199518+00:00",
+    "source": "manual",
+    "source_email": "t.omalley@buildcraft-solutions.co.uk",
+    "idempotency_key": null,
+    "status": "pending_review",
+    "summary": "BuildCraft Solutions Ltd requested loan. Expected timeline: 48 months. Next steps: Application process.",
+    "raw_summary": "Funding Request for Project \"Skyline Residential\" \u2014 BuildCraft Solutions Ltd\nTo: Credit Risk Department, Frontier Finance From: Thomas O\u2019Malley, Operations Manager\nDear Credit Team,\nI am writing on behalf of BuildCraft Solutions Ltd to request a credit facility of GBP 280,000. Our firm has recently been awarded a significant contract as the lead contractor for a new residential development in Surrey, and we require additional liquidity to mobilize our teams and secure materials.\nThis loan is intended to finance the upfront purchase of structural steel and timber at current market prices to avoid inflation-linked costs. Furthermore, we intend to purchase a specialized heavy-duty excavator, which will reduce our long-term rental expenses by approximately 20% over the next two years.\nOur annual turnover for the previous fiscal year was GBP 3.2M, and we currently maintain a low debt-to-equity ratio. We are proposing a repayment term of 48 months and can offer the new machinery as part of the security package.\nThank you for your consideration. I look forward to your response regarding the next steps in the application process.\nBest regards,\nThomas O\u2019Malley Operations Manager, BuildCraft Solutions Ltd Phone: +44 7700 900222 Email: t.omalley@buildcraft-solutions.co.uk",
+    "company_name": "BuildCraft Solutions Ltd",
+    "timeline": "48 months",
+    "next_steps": "Application process",
+    "deal_type": "loan",
+    "confidence": {
+      "overall": 0.0,
+      "contacts": 0.0,
+      "companies": 0.0,
+      "deals": 0.0
+    },
+    "duplicates": {
+      "companies": [],
+      "contacts": []
+    },
+    "review_notes": "",
+    "reply_draft": "",
+    "reply_status": "not_generated",
+    "sent_at": null,
+    "sent_by": null,
+    "delivery_status": null,
+    "resolved_duplicates": "",
+    "crm_data": {
+      "contact": [
+        {
+          "temp_id": "c1",
+          "existing_id": null,
+          "name": "Thomas O\u2019Malley",
+          "job_title": "Operations Manager",
+          "email": "t.omalley@buildcraft-solutions.co.uk",
+          "phone": "+44 7700 900222",
+          "decision_power": "Unknown"
+        }
+      ],
+      "company": [
+        {
+          "temp_id": "co1",
+          "existing_id": null,
+          "name": "BuildCraft Solutions Ltd",
+          "industry": "Construction",
+          "size": "Unknown",
+          "location": "Surrey"
+        }
+      ],
+      "deal": [
+        {
+          "temp_id": "d1",
+          "existing_id": null,
+          "name": "Funding Request for Project ",
+          "value": "280000",
+          "currency": "GBP",
+          "stage": "Unknown",
+          "timeline": "48 months",
+          "next_steps": "Application process",
+          "competitors": "ttt"
+        }
+      ],
+      "ticket": {
+        "ticket_id": "T-0013",
+        "created_at": "2026-04-02T11:05:04.199518+00:00",
+        "source": "manual",
+        "summary": "BuildCraft Solutions Ltd requested loan. Expected timeline: 48 months. Next steps: Application process.",
+        "company_name": "BuildCraft Solutions Ltd",
+        "timeline": "48 months",
+        "next_steps": "Application process",
+        "deal_type": "loan",
+        "primary_contact": "Thomas O\u2019Malley",
+        "source_email": "t.omalley@buildcraft-solutions.co.uk",
+        "status": "pending_review"
+      }
+    }
   }
 ]

@@ -34,5 +34,41 @@
     "phone": "Unknown",
     "decision_power": "yes",
     "company_id": "CO-2037"
+  },
+  {
+    "contact_id": "C-1041",
+    "name": "Robert Miller",
+    "job_title": "Operations Director",
+    "email": "Unknown",
+    "phone": "+44 7700 900444",
+    "decision_power": "Unknown",
+    "company_id": "CO-2038"
+  },
+  {
+    "contact_id": "C-1042",
+    "name": "David Sterling",
+    "job_title": "Founder",
+    "email": "d.sterling@orion-talent.co.uk",
+    "phone": "+44 7700 900333",
+    "decision_power": "yes",
+    "company_id": "CO-2039"
+  },
+  {
+    "contact_id": "C-1043",
+    "name": "Alice Thorne",
+    "job_title": "Director",
+    "email": "a.thorne@urbanbrew.co.uk",
+    "phone": "+44 7700 900111",
+    "decision_power": "yes",
+    "company_id": "CO-2040"
+  },
+  {
+    "contact_id": "C-1044",
+    "name": "Thomas O\u2019Malley",
+    "job_title": "Operations Manager",
+    "email": "t.omalley@buildcraft-solutions.co.uk",
+    "phone": "+44 7700 900222",
+    "decision_power": "Unknown",
+    "company_id": "CO-2041"
   }
 ]

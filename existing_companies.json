@@ -26,5 +26,33 @@
     "industry": "Retail Technology",
     "size": "Unknown",
     "location": "Unknown"
+  },
+  {
+    "company_id": "CO-2038",
+    "name": "Precision Engineering Ltd",
+    "industry": "Aerospace",
+    "size": "Unknown",
+    "location": "Unknown"
+  },
+  {
+    "company_id": "CO-2039",
+    "name": "Orion Talent Solutions Ltd",
+    "industry": "Recruitment",
+    "size": "Unknown",
+    "location": "United Kingdom"
+  },
+  {
+    "company_id": "CO-2040",
+    "name": "Urban Brew Coffee Ltd",
+    "industry": "Coffee Shop/Retail",
+    "size": "Unknown",
+    "location": "Bristol"
+  },
+  {
+    "company_id": "CO-2041",
+    "name": "BuildCraft Solutions Ltd",
+    "industry": "Construction",
+    "size": "Unknown",
+    "location": "Surrey"
   }
 ]
